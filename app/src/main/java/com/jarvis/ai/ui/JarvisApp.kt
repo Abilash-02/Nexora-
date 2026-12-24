@@ -48,7 +48,7 @@ import com.jarvis.ai.ui.theme.Muted
 import com.jarvis.ai.ui.theme.TextPrimary
 
 @Composable
-fun NexoraApp(chatViewModel: ChatViewModel = viewModel()) {
+fun JarvisApp(chatViewModel: ChatViewModel = viewModel()) {
     val uiState by chatViewModel.uiState.collectAsStateWithLifecycle()
     var draft by rememberSaveable { mutableStateOf("") }
 
@@ -116,7 +116,7 @@ private fun Header(onNewChat: () -> Unit) {
             contentAlignment = Alignment.Center,
         ) {
             Text(
-                text = "N",
+                text = "J",
                 color = Color.White,
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
@@ -125,7 +125,7 @@ private fun Header(onNewChat: () -> Unit) {
         Spacer(Modifier.width(12.dp))
         Column(modifier = Modifier.weight(1f)) {
             Text(
-                text = "Nexora",
+                text = "Jarvis",
                 color = TextPrimary,
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold,
@@ -234,7 +234,7 @@ private fun MessageComposer(
     ) {
         Column(modifier = Modifier.padding(start = 16.dp, end = 12.dp, top = 10.dp, bottom = 10.dp)) {
             Text(
-                text = "MESSAGE NEXORA",
+                text = "MESSAGE JARVIS",
                 color = Muted,
                 style = MaterialTheme.typography.labelSmall,
                 letterSpacing = MaterialTheme.typography.labelSmall.letterSpacing,

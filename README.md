@@ -1,6 +1,6 @@
-# Nexora
+# Jarvis
 
-Nexora is an Android assistant app built with Kotlin, Jetpack Compose, and an MVVM-style UI state layer. This initial phase provides the native app shell and a dark chat interface. It does not yet include an AI model, API integration, or persistent chat storage.
+Jarvis is an Android assistant app built with Kotlin, Jetpack Compose, and an MVVM-style UI state layer. This initial phase provides the native app shell and a dark chat interface. It does not yet include an AI model, API integration, or persistent chat storage.
 
 The Android application ID and Kotlin package are currently `com.jarvis.ai`.
 
@@ -14,7 +14,7 @@ app/
       ui/
         ChatUiState.kt
         ChatViewModel.kt
-        NexoraApp.kt
+        JarvisApp.kt
         theme/
     res/values/
     AndroidManifest.xml
@@ -39,4 +39,4 @@ The APK is written to:
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-The `Android debug APK` GitHub Actions workflow builds this same variant on pushes to `main` or `master`, pull requests, and manual dispatch. Successful runs upload the APK as the `nexora-debug-apk` artifact.
+The `Android debug APK` GitHub Actions workflow builds this same variant on pushes to `main` or `master`, pull requests, and manual dispatch. Successful runs upload the APK as the `jarvis-debug-apk` artifact.

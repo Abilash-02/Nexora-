@@ -5,7 +5,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-private val NexoraDarkColors = darkColorScheme(
+private val JarvisDarkColors = darkColorScheme(
     primary = Accent,
     onPrimary = Color(0xFF111526),
     secondary = Color(0xFF6ED9C0),
@@ -16,9 +16,9 @@ private val NexoraDarkColors = darkColorScheme(
 )
 
 @Composable
-fun NexoraTheme(content: @Composable () -> Unit) {
+fun JarvisTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = NexoraDarkColors,
+        colorScheme = JarvisDarkColors,
         content = content,
     )
 }
